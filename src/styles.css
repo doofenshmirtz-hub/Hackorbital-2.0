@@ -7,3 +7,77 @@
 @media(min-width:900px){.login{grid-template-columns:minmax(0,680px) minmax(0,440px);gap:0}.hero{border-radius:24px 0 0 24px}.auth{border-radius:0 24px 24px 0}}
 @media(max-width:900px){.sidebar{transform:translateX(-100%);transition:transform .2s}.sidebar.open{transform:translateX(0);box-shadow:20px 0 80px #0009}.close,.mobile{display:grid;background:none;border:0;color:#aab5c5}.close{margin-left:auto}.main{margin-left:0}.main header{padding:0 17px}.main main{padding:22px 17px}}
 @media(max-width:620px){.login{padding:10px}.hero{padding:28px;min-height:315px}.hero h1{font-size:44px}.rings{right:-80px;opacity:.25}.stats{gap:17px}.stats b{font-size:21px}.hero footer{font-size:7px}.auth{padding:28px}.metrics{grid-template-columns:repeat(2,1fr)}.tiles{grid-template-columns:1fr}.welcome{padding:19px}.welcome h2{font-size:20px}.welcome>span{width:55px;height:55px}.user>span:nth-last-child(1),.user>svg{display:none}}
+
+/* ===== Problem Pool ===== */
+.problem-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.problem-card{border:1px solid var(--line);background:#111a28;border-radius:13px;padding:20px;display:flex;flex-direction:column;transition:border-color .2s,background .2s}
+.problem-card.mine{border-color:var(--cyan);background:#0d2230}
+.problem-card.taken{border-color:#f3b95a44;background:#1e182a}
+.problem-card.full{border-color:#ff6c7944;background:#221214}
+.problem-card header{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.problem-code{font:700 11px ui-monospace;color:var(--cyan);background:#63e6df13;padding:4px 8px;border-radius:6px;border:1px solid #63e6df33}
+.problem-track{font:9px ui-monospace;color:var(--muted);letter-spacing:.08em}
+.problem-card h3{font-size:16px;margin:0 0 6px;color:#e9edf7}
+.problem-domain{font-size:11px;color:var(--muted);margin:0 0 14px}
+.problem-details{display:grid;gap:10px;margin-bottom:16px}
+.detail{font-size:11px;line-height:1.6;color:#b8c1d0}
+.detail b{color:#e9edf7}
+.problem-footer{display:flex;justify-content:space-between;align-items:center;padding-top:12px;border-top:1px solid var(--line);margin-top:auto}
+.claim-status{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--muted)}
+.claim-status svg{color:var(--cyan)}
+.claim-status b{color:#e9edf7}
+.lock-btn{height:36px;padding:0 16px;border:0;border-radius:8px;background:linear-gradient(100deg,#55dcd6,#7b9cff);color:#07101a;font-weight:700;font-size:12px;cursor:pointer}
+.lock-btn:disabled{opacity:.6;cursor:not-allowed}
+.already-locked{font-size:11px;color:var(--muted)}
+
+/* ===== Submissions ===== */
+.submissions-grid{display:grid;grid-template-columns:1fr;gap:20px}
+@media(min-width:900px){.submissions-grid{grid-template-columns:repeat(2,1fr)}}
+.submission-section{border:1px solid var(--line);background:#111a28;border-radius:13px;padding:20px}
+.submission-section h3{display:flex;align-items:center;gap:8px;font-size:14px;margin:0 0 6px}
+.sub-desc{font-size:11px;color:var(--muted);margin:0 0 16px}
+.submission-row{display:flex;justify-content:space-between;align-items:center;padding:10px;border:1px solid var(--line);border-radius:8px;background:#0c1320;margin-bottom:8px}
+.submission-row small{color:var(--muted);font-size:10px}
+.no-subs{font-size:12px;color:var(--muted);text-align:center;padding:20px}
+.dropzone{border:2px dashed var(--line);border-radius:10px;padding:24px;text-align:center;transition:border-color .2s,background .2s}
+.dropzone.active{border-color:var(--cyan);background:#63e6df0d}
+.dropzone-label{font-size:12px;color:var(--muted);cursor:pointer}
+.dropzone.active .dropzone-label{color:var(--cyan)}
+.links-form{display:grid;gap:12px}
+.links-form label{display:block;font-size:11px;color:#b6c1d1;font-weight:650;margin-bottom:6px}
+.links-form input{width:100%;height:42px;padding:0 12px;border:1px solid #ffffff20;border-radius:8px;background:#080e19;color:#fff;outline:0;font-size:12px}
+.links-form input:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #63e6df15}
+.links-form input:disabled{opacity:.5;cursor:not-allowed}
+
+/* ===== Scoreboards ===== */
+.scoreboard-tabs{display:flex;gap:8px;margin-bottom:20px}
+.tab{padding:10px 20px;border:1px solid var(--line);background:#111a28;border-radius:8px;color:#9ba9bc;font-size:12px;cursor:pointer}
+.tab.active{border-color:var(--cyan);background:#63e6df14;color:var(--cyan)}
+.scoreboard-section{margin-bottom:30px}
+.scoreboard-section h3{font-size:16px;margin:0 0 14px}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:#111a28}
+table{width:100%;border-collapse:collapse;font-size:11px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#0c1320;color:#8796ab;font:9px ui-monospace;letter-spacing:.07em;position:sticky;top:0}
+td{color:#e9edf7}
+tr:last-child td{border-bottom:none}
+.qualified-badge{font:700 8px ui-monospace;color:#07101a;background:var(--cyan);padding:2px 6px;border-radius:4px;margin-left:8px}
+.no-data{text-align:center;padding:40px;color:var(--muted)}
+
+/* ===== Organizer Console ===== */
+.admin-section{margin-bottom:30px}
+.admin-section h3{display:flex;align-items:center;gap:8px;font-size:16px;margin:0 0 16px}
+.admin-grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:900px){.admin-grid{grid-template-columns:1fr 1fr}}
+.admin-card{border:1px solid var(--line);background:#111a28;border-radius:13px;padding:20px}
+.admin-card h4{font-size:12px;color:var(--muted);margin:0 0 12px;text-transform:uppercase;letter-spacing:.08em}
+.admin-card p{margin:6px 0;font-size:12px}
+.admin-card b{color:#e9edf7}
+.btn-group{display:flex;flex-wrap:wrap;gap:10px}
+.btn-group button{height:40px;padding:0 16px;border:0;border-radius:8px;font-weight:700;font-size:12px;cursor:pointer;display:flex;align-items:center;gap:8px}
+.btn-group button.primary{background:linear-gradient(100deg,#55dcd6,#7b9cff);color:#07101a}
+.btn-group button.secondary{background:#1a2434;border:1px solid var(--line);color:#e9edf7}
+.btn-group button.danger{background:#ff6c7916;border:1px solid #ff6c7944;color:#ff9aa2}
+.btn-group button:disabled{opacity:.5;cursor:not-allowed}
+.admin-hint{font-size:11px;color:var(--muted);margin-top:12px}
+.admin-hint code{background:#0c1320;padding:2px 6px;border-radius:4px;font-family:ui-monospace}
